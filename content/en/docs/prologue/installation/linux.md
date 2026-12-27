@@ -28,19 +28,7 @@ The packaging details of the Snap package can be viewed [on GitHub](https://gith
 
 Script repository: <https://github.com/v2rayA/v2rayA-installer>
 
-Install with v2ray core:
-
-```sh
-sudo sh -c "$(wget -qO- https://hubmirror.v2raya.org/v2rayA/v2rayA-installer/raw/main/installer.sh)" @ --with-v2ray
-```
-
-Install with xray core:
-
-```sh
-sudo sh -c "$(wget -qO- https://hubmirror.v2raya.org/v2rayA/v2rayA-installer/raw/main/installer.sh)" @ --with-xray
-```
-
-If you prefer to use `curl` instead of `wget`, then replace `wget -qO-` with `curl -Ls`.
+See https://daeuniverse.org/guide/packages/ for how to install.
 
 ## Method 3: Manual installation
 
@@ -67,13 +55,7 @@ popd
 
 v2rayA only has a single binary, download it and put it in `/usr/local/bin/` or `/usr/bin/` (the former is recommended). Just like downloading v2ray, you need to pay attention to your CPU architecture when downloading.
 
-```sh
-pushd /tmp
-version="$(wget -qO- https://apt.v2raya.org/dists/v2raya/main/binary-amd64/Packages | grep Version cut -d' ' -f2)"
-wget https://github.com/v2rayA/v2rayA/releases/download/v$version/v2raya_linux_x64_$version
-install -Dm755 ./v2raya_linux_x64_$version /usr/local/bin/v2raya
-popd
-```
+See https://daeuniverse.org/guide/packages/ for how to install.
 
 ### Run
 
@@ -89,7 +71,7 @@ Notice:</br>
 ```ini
 [Unit]
 Description=A web GUI client of Project V which supports VMess, VLESS, SS, SSR, Trojan, Tuic and Juicity protocols
-Documentation=https://v2raya.org
+Documentation=https://github.com/v2rayA/v2rayA
 After=network.target nss-lookup.target iptables.service ip6tables.service nftables.service
 Wants=network.target
 

@@ -48,13 +48,7 @@ Xray installation reference: [https://github.com/XTLS/alpinelinux-install-xray](
 
 According to your platform, obtain the <code>v2raya_linux_xxx</code> <a>file with v2raya_linux_xxx from Release</a> and rename it to `v2raya` , then move `v2raya` to `/usr/local/bin` and give executable permissions.
 
-Example:
-
-```bash
-version=$(curl -s https://apt.v2raya.org/dists/v2raya/main/binary-amd64/Packages|grep Version|cut -d' ' -f2)
-curl -L https://github.com/v2rayA/v2rayA/releases/download/v$version/v2raya_linux_x64_$version --output v2raya
-mv ./v2raya /usr/local/bin/ && chmod +x /usr/local/bin/v2raya
-```
+See https://daeuniverse.org/guide/packages/ for how to install.
 
 You can use the `arch` command to query your platform architecture. For example, for the x86_64 architecture, you need to download the x64 version.
 

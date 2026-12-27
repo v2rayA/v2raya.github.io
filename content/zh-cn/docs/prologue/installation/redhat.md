@@ -88,11 +88,7 @@ V2Ray 安装参考：<https://github.com/v2fly/fhs-install-v2ray>
 
 <!-- Xray 安装参考：<https://github.com/XTLS/Xray-install> -->
 
-#### v2rayA 提供的镜像脚本（推荐）
-
-```bash
-curl -Ls https://mirrors.v2raya.org/go.sh | sudo bash
-```
+安装方法见 https://daeuniverse.org/guide/packages/ 。
 
 安装后可以关掉服务，因为v2rayA不依赖于该systemd服务。
 
