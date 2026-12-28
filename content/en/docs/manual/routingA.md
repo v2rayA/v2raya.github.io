@@ -36,7 +36,7 @@ default: httpout
 # Default three outbounds: proxy, block, direct
 
 # Domain name rules
-domain(domain: v2raya.org) -> socksout
+domain(domain: example.com) -> socksout
 domain(full: dns.google) -> proxy
 domain(contains: facebook) -> proxy
 domain(regexp: \.goo.*\.com$) -> proxy
@@ -61,7 +61,7 @@ sourcePort(38563) -> direct
 sourcePort(10080-30000) -> direct
 
 # Multi-domain rules
-domain(contains: google, domain: www.twitter.com, domain: v2raya.org) -> proxy
+domain(contains: google, domain: www.twitter.com, domain: example.com) -> proxy
 # Multiple IP rules
 ip(geoip:cn, geoip:private) -> direct
 ip(9.9.9.9, 223.5.5.5) -> direct

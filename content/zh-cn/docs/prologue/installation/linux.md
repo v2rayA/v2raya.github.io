@@ -28,19 +28,7 @@ Snap 包的打包详情可以[在 GitHub 上](https://github.com/v2rayA/v2rayA-s
 
 脚本仓库：<https://github.com/v2rayA/v2rayA-installer>
 
-与 v2ray core 一起安装：
-
-```sh
-sudo sh -c "$(wget -qO- https://hubmirror.v2raya.org/v2rayA/v2rayA-installer/raw/main/installer.sh)" @ --with-v2ray
-```
-
-与 xray core 一起安装：
-
-```sh
-sudo sh -c "$(wget -qO- https://hubmirror.v2raya.org/v2rayA/v2rayA-installer/raw/main/installer.sh)" @ --with-xray
-```
-
-如果你更倾向于使用 `curl` 而不是 `wget`，那么把 `wget -qO-` 换成 `curl -Ls` 即可。
+安装方法见 https://daeuniverse.org/guide/packages/ 。
 
 ## 方法三：手动安装
 
@@ -67,13 +55,7 @@ popd
 
 v2rayA 只有一个单独的二进制，下载下来放到 `/usr/local/bin/` 或 `/usr/bin/`（推荐前者）即可。和下载 v2ray 一样，下载的时候需要注意你的 CPU 架构。
 
-```sh
-pushd /tmp
-version="$(wget -qO- https://apt.v2raya.org/dists/v2raya/main/binary-amd64/Packages | grep Version cut -d' ' -f2)"
-wget https://github.com/v2rayA/v2rayA/releases/download/v$version/v2raya_linux_x64_$version
-install -Dm755 ./v2raya_linux_x64_$version /usr/local/bin/v2raya
-popd
-```
+安装方法见 https://daeuniverse.org/guide/packages/ 。
 
 ### 运行
 
@@ -89,7 +71,7 @@ popd
 ```ini
 [Unit]
 Description=A web GUI client of Project V which supports VMess, VLESS, SS, SSR, Trojan, Tuic and Juicity protocols
-Documentation=https://v2raya.org
+Documentation=https://github.com/v2rayA/v2rayA
 After=network.target nss-lookup.target iptables.service ip6tables.service nftables.service
 Wants=network.target
 

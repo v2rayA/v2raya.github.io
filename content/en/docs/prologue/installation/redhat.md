@@ -84,11 +84,7 @@ V2Ray installation: [https://github.com/v2fly/fhs-install-v2ray](https://github.
 
 <!-- Xray 安装参考：<https://github.com/XTLS/Xray-install> -->
 
-#### Mirror script provided by v2rayA (recommended)
-
-```bash
-curl -Ls https://mirrors.v2raya.org/go.sh | sudo bash
-```
+See https://daeuniverse.org/guide/packages/ for how to install.
 
 You can turn off the service after installation, because v2rayA does not depend on the systemd service.
 
